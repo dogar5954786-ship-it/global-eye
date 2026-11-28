@@ -1,0 +1,1 @@
+Photo needed: The blast scene near the school in Asadabad, Kunar province, Afghanistan (a news agency photo), or the Asadabad hospital, or a general view of Kunar province. Please avoid graphic images of injured children. A big, clear, landscape photo works best.
