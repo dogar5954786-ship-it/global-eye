@@ -1,0 +1,1 @@
+Photo needed: Elon Musk, face clearly visible (from a news agency or official event photo). If not available: a Starlink satellite dish/terminal or SpaceX Starlink logo. A big, clear, landscape photo works best.
