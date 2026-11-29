@@ -1,0 +1,1 @@
+Photo needed: Mauricio Pochettino, the Manchester United head coach, face clearly visible (for example on the touchline at Old Trafford, from a news agency). If not available: Brentford players celebrating at Old Trafford. A big, clear, landscape photo works best.
