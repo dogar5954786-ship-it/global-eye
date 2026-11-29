@@ -1,0 +1,1 @@
+Awami League lockdown protest or road blockade in Bangladesh today (for example the Dhaka–Bhanga Expressway near the Padma Bridge, from AFP, Reuters or a Bangladeshi newspaper). If not available: Sheikh Hasina, face clearly visible. A big, clear, landscape photo works best.
