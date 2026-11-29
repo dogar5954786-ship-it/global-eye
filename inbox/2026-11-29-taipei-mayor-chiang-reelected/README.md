@@ -1,0 +1,1 @@
+Photo needed: Chiang Wan-an, the Taipei mayor, face clearly visible (for example celebrating his win on election night, from a news agency or his official page). A big, clear, landscape photo works best.
