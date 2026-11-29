@@ -1790,5 +1790,57 @@
     ],
     "email_thread_id": "",
     "status": "expired"
+  },
+  {
+    "slug": "2026-11-28-peru-ecuador-el-nino-floods",
+    "created": "2026-11-28 16:20 PKT",
+    "headline": "[El Niño Strikes!] Floods Hit Peru and Ecuador, [34 Dead] in Ecuador",
+    "sub": "Piura and Manta under water",
+    "category": "climate",
+    "breaking": false,
+    "focus": 0.3,
+    "caption": "🌊 El Niño Strikes! Floods Hit Peru and Ecuador, 34 Dead in Ecuador\n\nHeavy rains linked to a very strong El Niño flooded cities in Peru and Ecuador on Friday. In Piura, northern Peru, water rose to waist height in the streets after 12 hours of heavy rain, AFP reported. Ecuador's risk management agency said 34 people have died and 47,000 have been affected across the country.\n\n🔹 About 2,000 families were affected in Piura, according to preliminary reports from Peru's civil defence chief. Flooding forced patients at a Piura hospital to move to its auditorium.\n🔹 In Manta, Ecuador, two rivers broke their banks and residents waded through chest-deep water.\n🔹 Peru's President Keiko Fujimori postponed a trip to Colombia because of the crisis. Peru's weather service warned more heavy rain could fall over the next four days.\n\n💬 Is your country ready for extreme weather like this? 👇\n\nSources: Al Jazeera, AFP\n\n#GlobalEye #ElNino #Peru #Ecuador #Floods #Climate",
+    "photo_needed": "Flooded streets in Piura, Peru, or Manta, Ecuador (a news agency photo of the El Niño floods), or a general flood scene from Peru/Ecuador. A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+      "https://www.koreatimes.co.kr/world/20261128/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+    ],
+    "email_thread_id": "",
+    "status": "expired"
+  },
+  {
+    "slug": "2026-11-28-falklands-oil-court-ruling",
+    "created": "2026-11-28 20:15 PKT",
+    "headline": "[Court Rules!] Argentina Loses Bid to Halt Falklands Oil Drilling, [18-3 Vote]",
+    "sub": "Sea tribunal rejects emergency request",
+    "category": "politics",
+    "breaking": false,
+    "focus": 0.3,
+    "caption": "⚖️ Court Rules! Argentina Loses Bid to Halt Falklands Oil Drilling, 18-3 Vote\n\nOn Saturday, the International Tribunal for the Law of the Sea in Hamburg, Germany, rejected Argentina's request for emergency measures to stop the Sea Lion oil project near the Falkland Islands. The UN-backed tribunal voted 18-3 against the request, AP reported.\n\n🔹 The Sea Lion project is run by Rockhopper Exploration (UK) and Navitas Petroleum (Israel) under Falkland Islands government licences.\n🔹 Argentina says the project breaks a UN resolution asking both sides to avoid one-sided actions while the sovereignty dispute is unresolved. The UK government welcomed the decision.\n🔹 Argentina's President Javier Milei said the decision \"is not the final word\". Argentina's wider arbitration case against the UK continues, and drilling is expected to start in March 2027, according to AP.\n\n💬 Should disputed areas be open to oil drilling? 👇\n\nSources: Al Jazeera (with AFP and Reuters), CBS News / AP\n\n#GlobalEye #Falklands #Argentina #UK #Oil #ITLOS",
+    "photo_needed": "The Falkland Islands (Stanley harbour or coastline), or an offshore oil rig in the South Atlantic, or the ITLOS tribunal building in Hamburg. A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
+      "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
+    ],
+    "email_thread_id": "",
+    "status": "expired"
+  },
+  {
+    "slug": "2026-11-28-afghanistan-kunar-school-blast",
+    "created": "2026-11-28 22:15 PKT",
+    "headline": "[School Tragedy] Blast Near Afghan School Kills [7 Students]",
+    "sub": "Up to 99 hurt in Kunar province",
+    "category": "world",
+    "breaking": false,
+    "focus": 0.3,
+    "caption": "💔 School Tragedy: Blast Near Afghan School Kills 7 Students\n\nAn explosion near a school in Kunar province, eastern Afghanistan, killed seven students on Saturday morning, a spokesperson for the Taliban Interior Ministry said. Up to 99 other people were injured, Reuters reported.\n\n🔹 The blast happened in the Andarsir area of Asadabad, the capital of Kunar province, which borders Pakistan.\n🔹 Preliminary reports say the explosion started at a depot storing explosives that belong to mining companies near the school, the ministry spokesperson said.\n🔹 Authorities say they are investigating and will share more details after their inquiry.\n\n💬 How can schools near mines and building sites be kept safe? 👇\n\nSources: Reuters, dpa\n\n#GlobalEye #Afghanistan #Kunar #Asadabad #SchoolSafety",
+    "photo_needed": "The blast scene near the school in Asadabad, Kunar province, Afghanistan (a news agency photo), or the Asadabad hospital, or a general view of Kunar province. Please avoid graphic images of injured children. A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
+      "https://www.yahoo.com/news/world/articles/explosion-near-school-afghanistan-kills-100331423.html",
+      "https://kuwaittimes.com/article/54533/world/afghanistan-school-blast-kills-7-students-and-wounds-99/"
+    ],
+    "email_thread_id": "",
+    "status": "expired"
   }
 ]
