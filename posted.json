@@ -1842,5 +1842,24 @@
     ],
     "email_thread_id": "",
     "status": "expired"
+  },
+  {
+    "slug": "2026-11-29-taipei-mayor-chiang-reelected",
+    "created": "2026-11-29 07:20 PKT",
+    "headline": "[Re-Elected!] Taipei Mayor Chiang Wan-an Wins Second Term With [Nearly 54%]",
+    "sub": "Beats DPP challenger Puma Shen",
+    "category": "politics",
+    "breaking": false,
+    "focus": 0.2,
+    "caption": "🗳️ Re-Elected! Taipei Mayor Chiang Wan-an Wins Second Term With Nearly 54%\n\nTaipei Mayor Chiang Wan-an of the opposition Kuomintang (KMT) party won a second term in Taiwan's local elections on Saturday. He won nearly 54% of the vote and beat Puma Shen of President Lai Ching-te's Democratic Progressive Party (DPP), the BBC reported.\n\n🔹 Voters in 22 cities and counties across Taiwan chose mayors and other local leaders in the elections, Al Jazeera reported.\n🔹 The DPP won in some areas seen as KMT strongholds, including Taichung, according to the BBC. Chiang won more than 67% in Taipei in 2022.\n🔹 Beijing had called Shen a \"danger to stability\" in the Taiwan Strait. The next presidential election is due in early 2028.\n\n💬 What matters most to you when voting for a city mayor? 👇\n\nSources: BBC, Al Jazeera\n\n#GlobalEye #Taiwan #Taipei #ChiangWanAn #Elections #KMT",
+    "photo_needed": "Chiang Wan-an, the Taipei mayor, face clearly visible (for example celebrating his win on election night, from a news agency or his official page). A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/taiwans-opposition-fends-off-beijing-014945144.html",
+      "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+      "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders"
+    ],
+    "email_thread_id": "",
+    "status": "expired",
+    "expired_at": "2026-11-29 16:10 PKT"
   }
 ]
