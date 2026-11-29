@@ -1861,5 +1861,24 @@
     "email_thread_id": "",
     "status": "expired",
     "expired_at": "2026-11-29 16:10 PKT"
+  },
+  {
+    "slug": "2026-11-29-iran-used-starlink-attacks",
+    "created": "2026-11-29 08:15 PKT",
+    "headline": "[Big Report!] Iran Used Musk's [Starlink] in Attacks on US Forces, Says Washington Post",
+    "sub": "Musk reportedly enraged, sources tell the Post",
+    "category": "tech",
+    "breaking": false,
+    "focus": 0.2,
+    "caption": "🛰️ Big Report! Iran Used Musk's Starlink in Attacks on US Forces, Says Washington Post\n\nIran used SpaceX's Starlink satellite internet in attacks on US forces after the US and Israel launched strikes on Iran, The Washington Post reported on Saturday, citing sources. Reuters also reported on the Post's findings.\n\n🔹 SpaceX boss Elon Musk was \"enraged\" after learning of two unauthorised uses of Starlink that his team linked to Iran's efforts against US forces, two people told the Post.\n🔹 Defense Secretary Pete Hegseth was told about Iran's use of Starlink in a classified report, according to the Post. Starlink is not licensed in Iran.\n🔹 The Pentagon told Reuters it \"is not aware of the report\" to the defence secretary's office. SpaceX did not immediately comment.\n\n💬 Should companies control how their satellites are used in wars? 👇\n\nSources: The Washington Post, Reuters\n\n#GlobalEye #Starlink #ElonMusk #SpaceX #Iran #Tech",
+    "photo_needed": "Elon Musk, face clearly visible (from a news agency or official event photo). If not available: a Starlink satellite dish/terminal or the Starlink logo. A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.yahoo.com/news/articles/iran-used-starlink-attacks-us-232701117.html",
+      "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+      "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137"
+    ],
+    "email_thread_id": "",
+    "status": "expired",
+    "expired_at": "2026-11-29 17:10 PKT"
   }
 ]
