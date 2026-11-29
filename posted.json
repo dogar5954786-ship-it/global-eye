@@ -1880,5 +1880,23 @@
     "email_thread_id": "",
     "status": "expired",
     "expired_at": "2026-11-29 17:10 PKT"
+  },
+  {
+    "slug": "2026-11-29-brentford-thrash-man-united",
+    "created": "2026-11-29 10:15 PKT",
+    "headline": "[Old Trafford Nightmare!] Brentford Thrash Man United [4-0] in Pochettino's First Home Game",
+    "sub": "United now 19th in the Premier League",
+    "category": "sports",
+    "breaking": false,
+    "focus": 0.2,
+    "caption": "⚽ Old Trafford Nightmare! Brentford Thrash Man United 4-0 in Pochettino's First Home Game\n\nBrentford beat Manchester United 4-0 at Old Trafford in the Premier League on Saturday, November 28. It was new head coach Mauricio Pochettino's first home game in charge, ESPN and NBC Sports reported.\n\n🔹 Callum Wilson scored twice in the first half. Kristoffer Ajer and substitute Kevin Schade added late goals.\n🔹 It was United's second 4-0 league defeat in a row, after losing at Liverpool last weekend. Fans booed at half-time and at the final whistle, ESPN reported.\n🔹 United are 19th, one point above Crystal Palace. If Palace beat Hull City on Sunday, United will drop to the bottom. Brentford moved up to fifth.\n\n💬 Can Pochettino turn Manchester United around this season? 👇\n\nSources: ESPN, NBC Sports\n\n#GlobalEye #ManUtd #Brentford #Pochettino #PremierLeague #Football",
+    "photo_needed": "Mauricio Pochettino, the Manchester United head coach, face clearly visible (for example on the touchline at Old Trafford, from a news agency). If not available: Brentford players celebrating at Old Trafford. A big, clear, landscape photo works best.",
+    "sources": [
+      "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
+      "https://www.nbcsports.com/soccer/live/manchester-united-vs-brentford-live-updates-score-goals-highlights-stats-2026-november-28"
+    ],
+    "email_thread_id": "",
+    "status": "expired",
+    "expired_at": "2026-11-29 19:10 PKT"
   }
 ]
