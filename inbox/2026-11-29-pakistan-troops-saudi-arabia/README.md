@@ -1,0 +1,1 @@
+Pakistani troops at the send-off ceremony for Saudi Arabia (ISPR photo, e.g. from Dawn or ISPR's page), or Defence Minister Khawaja Asif at the ceremony. If not available: Pakistan and Saudi flags or soldiers. A big, clear, landscape photo works best.
